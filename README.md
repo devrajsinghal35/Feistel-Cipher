@@ -2,12 +2,6 @@
 
 A modular cryptographic simulation written in **C** alongside an interactive **JavaScript** single-page web environment. This project showcases the fundamental mathematical mechanics behind symmetric key block ciphers—specifically mapping out data splitting, substitution/diffusion round networks, and reversible key routing.
 
-## 🚀 Live Interactive Demo
-Try out the web version instantly on your browser: 
-**[👉 Replace with your live GitHub Pages Link Here]**
-
----
-
 ## 🛠️ Cryptographic Architecture
 
 A Feistel network relies on splitting a discrete data block into two equal halves ($L$ and $R$) and applying an asymmetric round function to only one half per iteration. This design guarantees mathematical reversibility without requiring an invertible round function ($F$).
